@@ -1,0 +1,33 @@
+{
+    "name": "rocketlander",
+    "version": "1.0.0",
+    "description": "Modern C++23 Space Business Simulation Game",
+    "dependencies": [
+        {
+            "name": "vulkan",
+            "features": ["dxc"]
+        },
+        "vk-bootstrap",
+        "glfw3",
+        "glm",
+        "box2d",
+        "imgui",
+        {
+            "name": "imgui",
+            "features": ["glfw-binding", "vulkan-binding"]
+        },
+        "stb",
+        "fmt",
+        {
+            "name": "gtest",
+            "$comment": "For unit testing"
+        }
+    ],
+    "builtin-baseline": "3426db05b996481ca31e95fff3734cf23e0f51bc",
+    "overrides": [
+        {
+            "name": "vulkan",
+            "version": "1.3.268.0"
+        }
+    ]
+}
